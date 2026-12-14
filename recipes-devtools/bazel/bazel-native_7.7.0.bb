@@ -22,6 +22,7 @@ CCACHE_DISABLE = "1"
 
 DEPENDS = "coreutils-native \
            zip-native \
+           unzip-native \
            openjdk-21-native \
           "
 
