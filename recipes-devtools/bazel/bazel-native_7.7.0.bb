@@ -16,9 +16,9 @@ UPSTREAM_CHECK_REGEX = "releases/tag/v?(?P<pver>\d+(\.\d+)+)$"
 
 inherit python3native
 
-INHIBIT_SYSROOT_STRIP = "1"
+INHIBIT_SYSROOT_STRIP = True
 
-CCACHE_DISABLE = "1"
+CCACHE_DISABLE = True
 
 DEPENDS = "coreutils-native \
            zip-native \
@@ -40,7 +40,7 @@ EXTRA_BAZEL_ARGS = " \
     ${@oe.utils.conditional("BAZEL_MEM", "", "", "--local_resources=memory=${BAZEL_MEM}", d )} \
 "
 
-do_compile[network] = "1"
+do_compile[network] = True
 do_compile () {
     BAZEL_DEV_VERSION_OVERRIDE="7.7.0" \
     BAZEL_WRKDIR="${BAZEL_DIR}" \

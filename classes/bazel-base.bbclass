@@ -8,7 +8,7 @@ BAZEL_MEM ??= "HOST_RAM*.25"
 
 TS_DL_DIR ??= "${DL_DIR}"
 
-CCACHE_DISABLE = "1"
+CCACHE_DISABLE = True
 
 export HOSTTOOLS_DIR
 

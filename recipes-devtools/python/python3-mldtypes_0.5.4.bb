@@ -26,6 +26,6 @@ RDEPENDS:${PN} = " \
     python3-numpy \
 "
 
-CCACHE_DISABLE = "1"
+CCACHE_DISABLE = True
 
 BBCLASSEXTEND = "native"

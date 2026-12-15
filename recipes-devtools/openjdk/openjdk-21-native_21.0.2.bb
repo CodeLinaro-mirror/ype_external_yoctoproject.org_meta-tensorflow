@@ -10,9 +10,9 @@ SRC_URI = " \
 
 S = "${UNPACKDIR}/jdk-21.0.2"
 
-do_patch[noexec] = "1"
-do_configure[noexec] = "1"
-do_compile[noexec] = "1"
+do_patch[noexec] = True
+do_configure[noexec] = True
+do_compile[noexec] = True
 
 do_install () {
 	install -d ${D}${libdir}/jvm/openjdk-21-native
@@ -20,7 +20,7 @@ do_install () {
 }
 
 inherit native
-INHIBIT_SYSROOT_STRIP = "1"
+INHIBIT_SYSROOT_STRIP = True
 
 python __anonymous() {
     if d.getVar("BUILD_ARCH") != "x86_64":

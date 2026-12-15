@@ -164,4 +164,4 @@ inherit unsupportarch
 
 export YOCTO_NATIVE_SYSROOT = "${BAZEL_OUTPUTBASE_DIR}/external/yocto_compiler/recipe-sysroot-native"
 
-do_compile[network] = "1"
+do_compile[network] = True

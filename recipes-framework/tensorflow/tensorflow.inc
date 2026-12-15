@@ -64,7 +64,7 @@ export TS_DL_DIR
 
 export PIP_CACHE_DIR = "${S}/.cache"
 
-do_compile[network] = "1"
+do_compile[network] = True
 
 REMOVE_NVIDIA_FILE ?= "1"
 remove_nvidia_files() {
